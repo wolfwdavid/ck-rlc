@@ -1,0 +1,15 @@
+{
+	"slug": "rlc",
+	"name": "RLC",
+	"version": "1.0.0",
+	"blurb": "A multi-season series in development, with a pilot about an ad-tracking worker who falls for the woman he watches, episode breakdowns, scenes and a soundtrack.",
+	"repo": "wolfwdavid/ck-rlc",
+	"live": "https://wolfwdavid.github.io/ck-rlc/",
+	"data": {
+		"kind": "collection",
+		"notes": 38,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
